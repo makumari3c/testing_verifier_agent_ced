@@ -1,0 +1,23 @@
+# MCP Tool Requirements for Playwright Test Verifier
+# ================================================
+
+# Core MCP dependencies
+mcp>=1.0.0
+
+# LangChain and Groq dependencies
+langchain>=0.1.0
+langchain-groq>=0.1.0
+langchain-core>=0.1.0
+groq>=0.4.0
+
+# Environment and utilities
+python-dotenv>=1.0.0
+
+# HTTP requests
+httpx>=0.24.0
+requests>=2.31.0
+
+# Optional Flask dependencies (if running as web service)
+Flask==2.3.3
+Flask-CORS==4.0.0
+Werkzeug==2.3.7
